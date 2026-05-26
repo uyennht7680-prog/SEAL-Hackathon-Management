@@ -11,3 +11,19 @@
 | Đặng Ái Nhân | 052305007688 | Phân tích yêu cầu / Thiết kế |
 | Phạm Minh Tâm | 2251150033 | Kiểm thử / Viết báo cáo |
 
+## Công nghệ sử dụng
+
+(cập nhật sau khi nhóm chốt)
+
+## Tài liệu
+
+* Jira Board: 
+* Báo cáo LaTeX: 
+
+## Quy tắc commit
+
+* feat: thêm tính năng mới
+* fix: sửa lỗi
+* docs: viết tài liệu
+* setup: cấu hình môi trường
+* test: viết test case
